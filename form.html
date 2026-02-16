@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>login form</title>
+</head>
+<body>
+    <div class="card">
+        <h2>
+            Login
+        </h2>
+        <p>
+           Please fill this field out:
+        </p>
+        <form>
+            <input type="email" placeholder="Username,Email" required><br><br>
+             <input type="password" placeholder="Password" required><br><br>
+             <button>Login</button><br>
+             <p>Create anew account? <a href="signup.html">Signup</a></p>
+             <p>Forgot password? <a href="signup.html">Reset it</a></p>
+        </form>
+    </div>
+    <style>
+        .card{
+            background: rgb(77, 77, 77);
+            width: 300px;
+            height: 400px;
+            border-radius: 12px;
+            padding: 15px;
+            margin-left: 450px;
+            margin-top: 95px;
+        }
+        h2{
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+        .card input{
+            width: 220px;
+            height: 25px;
+            border-radius: 5px;
+            border: none;
+            background: rgb(175, 173, 173);
+            color: black;
+            margin-left: 35px;
+        }
+        .card button{
+            height: 25px;
+            width: 50px;
+            font-family: Arial, Helvetica, sans-serif;
+            background: rgb(111, 121, 121);
+            border: none;
+            border-radius: 6px;
+            margin-left: 120px;
+        }
+        body{
+            background: rgb(0, 0, 0);
+    
+        }
+        p{
+            font-family:Arial, Helvetica, sans-serif ;
+            text-align: center;
+        }
+        p a{
+            color: black;
+        }
+    </style>
+    <script>
+        let name="group";
+        let password="2222";
+        if (name==="group" && password===2222) {
+          alert("Access granted");  
+        } else{
+             alert("Access denied");
+        }
+    </script>
+</body>
+</html>
